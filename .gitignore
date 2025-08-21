@@ -1,0 +1,24 @@
+# Entorno virtual
+env/
+venv/
+.venv/
+
+# Archivos de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# Archivos de logs
+*.log
+
+# Archivos de Node
+frontend/node_modules/
+frontend/.next/
+frontend/.nuxt/
+frontend/dist/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
